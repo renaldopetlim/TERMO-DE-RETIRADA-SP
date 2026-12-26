@@ -381,3 +381,18 @@ footer {
     transform: scale(1);
   }
 }
+
+/* Aviso de mudança de endereço */
+.aviso-migracao {
+  padding: 12px 16px;
+  background: #fff3cd;
+  color: #4a3800;
+  font-size: 0.9rem;
+  text-align: center;
+}
+
+.aviso-migracao a {
+  color: #17264d;
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
